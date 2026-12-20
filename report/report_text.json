@@ -17,7 +17,7 @@
 },
 {
 "t": "sub",
-"x": "Code, data and reproduction instructions: https://github.com/<your-username>/SCE520-TEP-project"
+"x": "Code, data and reproduction instructions: https://github.com/butcherdot13/SCE-520-project"
 },
 {
 "t": "pb"
@@ -711,7 +711,7 @@
 },
 {
 "t": "p",
-"x": "All programs, generated datasets, result tables and figures are in the GitHub repository (https://github.com/<your-username>/SCE520-TEP-project). The README gives the exact simulator version and the commands that regenerate every dataset, table and figure in this report; all runs are seeded."
+"x": "All programs, generated datasets, result tables and figures are in the GitHub repository (https://github.com/butcherdot13/SCE-520-project). The README gives the exact simulator version and the commands that regenerate every dataset, table and figure in this report; all runs are seeded."
 },
 {
 "t": "h1",

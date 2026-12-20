@@ -8,7 +8,7 @@ ds = D["det_stats"]
 spf = D["sp_final"]
 nsd = D["n_shutdown"]
 
-GITHUB = "https://github.com/<your-username>/SCE520-TEP-project"   # replace before submission
+GITHUB = "https://github.com/butcherdot13/SCE-520-project"
 
 B = []
 def add(t, x=None, **k):

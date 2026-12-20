@@ -1,0 +1,4 @@
+numpy
+pandas
+matplotlib
+tep @ git+https://github.com/jkitchin/tennessee-eastman-profbraatz.git@9a6c8e5fcef4a2850778704e7793c87b0a187005
